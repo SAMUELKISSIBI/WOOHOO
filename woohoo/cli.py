@@ -28,10 +28,8 @@ def format_line(hit) -> Text:
     return t
 
 def donation_footer() -> Text:
-    btc = os.getenv("WOOHOO_BTC_ADDRESS", "VOTRE_ADRESSE_BITCOIN_ICI")
     footer = Text()
     footer.append("\n")
-    footer.append("BTC Donations : ", style="dim")
     footer.append(btc, style="bold")
     return footer
 

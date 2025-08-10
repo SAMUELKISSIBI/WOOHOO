@@ -21,17 +21,13 @@ pip install -e .
 
 Chargement avec spinner et compteur, puis liste colorée des sites.
 
-## Adresse BTC (donation)
 
 Définissez votre adresse via la variable d'environnement :
 
 ```bash
-export WOOHOO_BTC_ADDRESS=bc1votreadresse...
 # Windows PowerShell
-# $Env:WOOHOO_BTC_ADDRESS='bc1votreadresse...'
 ```
 
-Sinon, modifiez la constante dans `woohoo/cli.py` (placeholder `VOTRE_ADRESSE_BITCOIN_ICI`).
 
 ## Providers inclus
 
